@@ -1,2 +1,2 @@
-Welcome to the OpenDoggo wiki!
+# Welcome to the OpenDoggo wiki!
 
